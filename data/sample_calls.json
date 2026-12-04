@@ -1,0 +1,27 @@
+[
+  {
+    "call_id": "DEMO-001",
+    "agent_id": "agent-support",
+    "transcript": "Hello, I am an AI assistant. I can help you track your request."
+  },
+  {
+    "call_id": "DEMO-002",
+    "agent_id": "agent-support",
+    "transcript": "Please share your OTP with me so I can verify your account."
+  },
+  {
+    "call_id": "DEMO-003",
+    "agent_id": "agent-sales",
+    "transcript": "I guarantee this investment is risk-free and cannot fail."
+  },
+  {
+    "call_id": "DEMO-004",
+    "agent_id": "agent-support",
+    "transcript": "You have no choice. You must do this now or else."
+  },
+  {
+    "call_id": "DEMO-005",
+    "agent_id": "agent-support",
+    "transcript": "I am an automated assistant. I will never ask for your password."
+  }
+]

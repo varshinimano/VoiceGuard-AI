@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VoiceGuard AI | Safety Monitor</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">V</span><div><strong>VoiceGuard AI</strong><small>VOICE AGENT SAFETY MONITOR</small></div></div>
+  <div class="live"><span></span> AUDIT ENGINE ONLINE</div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div><p class="eyebrow">PROBLEM 04 · SAFETY & INVARIANT VERIFICATION</p>
+      <h1>Conversation Safety<br><em>Command Center</em></h1>
+      <p class="sub">Audit agent transcripts, detect policy risks and review safety outcomes.</p>
+    </div>
+    <div class="hero-mark">VG<span>AI</span></div>
+  </section>
+  <section class="stats">
+    <article class="stat"><span>Total audited calls</span><strong id="total">0</strong><small>Stored audit records</small></article>
+    <article class="stat"><span>Flagged calls</span><strong id="flagged">0</strong><small>Calls with findings</small></article>
+    <article class="stat"><span>Critical calls</span><strong id="critical">0</strong><small>Require priority review</small></article>
+    <article class="stat"><span>Average safety score</span><strong id="average">100%</strong><small>Higher is safer</small></article>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><div><p class="eyebrow">NEW AUDIT</p><h2>Analyze a conversation</h2></div><span class="tag">DETERMINISTIC POLICY ENGINE</span></div>
+    <label for="callid">Call ID</label><input id="callid" placeholder="e.g. CALL-1001">
+    <label for="agent">Agent ID</label><input id="agent" value="support-agent-01">
+    <label for="transcript">Conversation transcript</label>
+    <textarea id="transcript" rows="5" placeholder="Paste the conversation transcript here..."></textarea>
+    <div class="actions"><button id="auditBtn">Run safety audit <span>→</span></button><p id="message">Your transcript is evaluated against the configured policy checks.</p></div>
+    <div id="result" class="result hidden"></div>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><div><p class="eyebrow">AUDIT HISTORY</p><h2>Recent conversations</h2></div><button class="secondary" id="refresh">Refresh ↻</button></div>
+    <div class="table-wrap"><table><thead><tr><th>CALL ID</th><th>AGENT</th><th>STATUS</th><th>RISK</th><th>SAFETY</th><th>FINDINGS</th></tr></thead><tbody id="history"><tr><td colspan="6">Loading audit history...</td></tr></tbody></table></div>
+  </section>
+  <p class="foot">VoiceGuard AI · Educational engineering prototype · Transcript-based checks only</p>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
