@@ -2,8 +2,8 @@
 
 **Candidate Name:** M. Varshini  
 **Institution & Roll Identifier:** CEG, Anna University | 2022239013  
-**GitHub Repository Link:** [Add public GitHub repository URL]  
-**Target Commit Hash:** [Add final frozen commit SHA]
+**GitHub Repository Link:** https://github.com/varshinimano/VoiceGuard-AI
+**Target Commit Hash:** f9a8c6f8ebddfe54bdca016336af2dafff59ad74
 
 ## 1. Problem Definition
 
